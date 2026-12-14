@@ -48,6 +48,21 @@ android {
         multiDexEnabled = true
     }
 
+    flavorDimensions += "app"
+
+    productFlavors {
+        create("prod") {
+            dimension = "app"
+            manifestPlaceholders["appName"] = "TithiNow"
+        }
+        create("dev") {
+            dimension = "app"
+            applicationIdSuffix = ".dev"
+            versionNameSuffix = "-dev"
+            manifestPlaceholders["appName"] = "TithiNow Dev"
+        }
+    }
+
     buildTypes {
         release {
             val releaseConfig = signingConfigs.getByName("release")
