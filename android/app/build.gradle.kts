@@ -57,9 +57,9 @@ android {
         }
         create("dev") {
             dimension = "app"
-            applicationIdSuffix = ".dev"
-            versionNameSuffix = "-dev"
-            manifestPlaceholders["appName"] = "TithiNow Dev"
+            applicationIdSuffix = ".v2"
+            versionNameSuffix = "-v2"
+            manifestPlaceholders["appName"] = "TithiNow V2"
         }
     }
 
